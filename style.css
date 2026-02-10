@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#corpo {
+    
+
+    background-color: bisque;
+    padding: 88px 80px;
+}
+
+#header h2 {
+    color: #E1624F;
+}
+
+#header h1 {
+    font-size: 2.7em;
+}
+
+#Busan h2 {
+    color: #E1624F;
+}
+
+span {
+    color: blue;
+}
+
+p {
+    width: 1120px;
+}
+#rodape{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
